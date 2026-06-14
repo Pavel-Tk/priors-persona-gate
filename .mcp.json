@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "priors": {
+      "type": "http",
+      "url": "${PRIORS_MCP_URL}",
+      "headers": {
+        "Authorization": "Bearer ${PRIORS_API_KEY}"
+      }
+    }
+  }
+}

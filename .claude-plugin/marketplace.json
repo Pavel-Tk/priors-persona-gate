@@ -1,0 +1,15 @@
+{
+  "name": "priors-persona-gate",
+  "owner": {
+    "name": "Pavel Tkachyk",
+    "email": "p.tkachyk.by@gmail.com"
+  },
+  "description": "One-plugin marketplace for the Priors Persona Gate.",
+  "plugins": [
+    {
+      "name": "priors-persona-gate",
+      "source": "./",
+      "description": "Forces the agent to consult a calibrated customer persona (via the hosted Priors ask_persona MCP tool) before presenting plans or finishing product work."
+    }
+  ]
+}

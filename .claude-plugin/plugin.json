@@ -1,0 +1,8 @@
+{
+  "name": "priors-persona-gate",
+  "displayName": "Priors Persona Gate",
+  "version": "0.1.0",
+  "description": "Forces the agent to consult a calibrated customer persona (via the hosted Priors ask_persona MCP tool) before presenting plans or finishing product work.",
+  "author": { "name": "Pavel Tkachyk", "email": "p.tkachyk.by@gmail.com" },
+  "keywords": ["priors", "customer", "persona", "feedback", "gate"]
+}
