@@ -105,7 +105,7 @@ expansion in `.mcp.json`) and the hook scripts (`process.env`) must see them.
 |-----|----------|---------|
 | `PRIORS_MCP_URL` | ✅ | Hosted Priors MCP endpoint, e.g. `https://priors-mcp.<region>.azurecontainerapps.io/mcp` |
 | `PRIORS_API_KEY` | ✅ | Workspace key `pk_…` (sent as `Authorization: Bearer`) |
-| `PRIORS_PERSONA_SEGMENT` | recommended | Segment tag the agent must query, e.g. `enterprise` |
+| `PRIORS_PERSONA_SEGMENT` | recommended | Segment tag the agent must query — use the exact value your Priors operator hands off (it must match a calibrated persona's segment tag on the server), e.g. `accountant` |
 | `PRIORS_ENFORCE_PATHS` | optional | `;`-separated project path prefixes to gate. If unset, use a `.priors-gate` marker file (next section). |
 
 **Windows (PowerShell)** — persists across sessions:
@@ -113,7 +113,7 @@ expansion in `.mcp.json`) and the hook scripts (`process.env`) must see them.
 ```powershell
 setx PRIORS_MCP_URL "https://priors-mcp.delightfulhill-7fed9d8f.northeurope.azurecontainerapps.io/mcp"
 setx PRIORS_API_KEY "pk_xxxxxxxxxxxx"
-setx PRIORS_PERSONA_SEGMENT "enterprise"
+setx PRIORS_PERSONA_SEGMENT "accountant"
 # optional, gate only these project roots:
 setx PRIORS_ENFORCE_PATHS "C:\Software_projects\Priors;C:\work\my-product"
 # close and reopen the terminal / Claude Code so the new environment is picked up
@@ -124,7 +124,7 @@ setx PRIORS_ENFORCE_PATHS "C:\Software_projects\Priors;C:\work\my-product"
 ```bash
 export PRIORS_MCP_URL="https://…/mcp"
 export PRIORS_API_KEY="pk_xxxxxxxxxxxx"
-export PRIORS_PERSONA_SEGMENT="enterprise"
+export PRIORS_PERSONA_SEGMENT="accountant"
 export PRIORS_ENFORCE_PATHS="/home/me/Priors:/home/me/my-product"   # note: paths joined by ';' on all OSes
 ```
 
