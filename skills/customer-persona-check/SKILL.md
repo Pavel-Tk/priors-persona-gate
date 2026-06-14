@@ -27,7 +27,7 @@ configured segment (the gate's reminder text states which one, from
 ```
 ask_persona({
   question: "<a concrete, decision-relevant question about the plan or change>",
-  segment: "<the configured segment, e.g. enterprise>"
+  segment: "<the configured segment, e.g. accountant>"
 })
 ```
 
